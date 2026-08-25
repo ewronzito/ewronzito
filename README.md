@@ -1,3 +1,2 @@
 <div align="center">
-<img src="<img width="736" height="813" alt="720775758_1335033158775959_7313851842570682270_n" src="https://github.com/user-attachments/assets/05bbbfd4-58b8-41db-b7ec-326e22df9e68" />" width="700px" />
-</div>
+<img src="[https://desblogada.files.wordpress.com/2021/05/kaka-cordovil-java-developer-2.gif](https://github.com/user-attachments/assets/e3ae3144-c7bd-4388-81dd-11b8ddb7a384)" width="700px"
